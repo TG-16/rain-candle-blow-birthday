@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Realistic 3D Birthday Cake</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="setup-screen" class="overlay">
+        <h1>Birthday Ritual 🎂</h1>
+        <p>Allow microphone access so you can blow out the candles!</p>
+        <div class="input-group">
+            <input type="number" id="ageInput" placeholder="Enter age"  min="1" max="100">
+            <button id="initBtn">Bake the Cake</button>
+        </div>
+    </div>
+
+    <div id="stage" class="hidden">
+        
+        <div class="cake-wrapper">
+            <div class="plate"></div>
+            
+            <div class="cake">
+                <div class="cake-bottom"></div>
+                <div class="cake-side"></div>
+                
+                <div class="icing-side">
+                    <div class="drip" style="left: 10%; height: 45px;"></div>
+                    <div class="drip" style="left: 25%; height: 25px;"></div>
+                    <div class="drip" style="left: 45%; height: 55px;"></div>
+                    <div class="drip" style="left: 65%; height: 35px;"></div>
+                    <div class="drip" style="left: 85%; height: 50px;"></div>
+                </div>
+                <div class="icing-top"></div>
+
+                <div class="cake-top" id="cake-surface"></div>
+            </div>
+        </div>
+
+        <div class="ui-feedback">
+            <p id="statusText">Take a deep breath and blow! 🌬️</p>
+            <div class="mic-meter"><div id="meter-fill"></div></div>
+        </div>
+        
+        <div id="spark-container"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
